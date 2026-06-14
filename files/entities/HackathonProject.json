@@ -1,0 +1,80 @@
+{
+  "type": "object",
+  "properties": {
+    "project_name": {
+      "type": "string"
+    },
+    "problem_statement": {
+      "type": "string"
+    },
+    "target_users": {
+      "type": "string"
+    },
+    "proposed_solution": {
+      "type": "string"
+    },
+    "hackathon_name": {
+      "type": "string"
+    },
+    "time_remaining_hours": {
+      "type": "number"
+    },
+    "team_size": {
+      "type": "number"
+    },
+    "tech_stack": {
+      "type": "object"
+    },
+    "mvp_features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Ideation",
+        "Building",
+        "Polishing",
+        "Pitching",
+        "Submitted"
+      ]
+    },
+    "innovation_score": {
+      "type": "number"
+    },
+    "technical_score": {
+      "type": "number"
+    },
+    "business_score": {
+      "type": "number"
+    },
+    "presentation_score": {
+      "type": "number"
+    },
+    "impact_score": {
+      "type": "number"
+    },
+    "winning_probability": {
+      "type": "number"
+    },
+    "revenue_model": {
+      "type": "string"
+    },
+    "market_size": {
+      "type": "string"
+    },
+    "pitch_deck_content": {
+      "type": "string"
+    },
+    "survival_mode_active": {
+      "type": "boolean"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "name": "HackathonProject"
+}
